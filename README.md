@@ -3,6 +3,7 @@
 <div align="center">
   <a href="https://kaushalluffa.com/?utm_campaign=portfolio&utm_source=github" target="_blank">My Portfolio</a>
 </div>
+<br/>
 <div align="center">
   <a href="https://linkedin.com/in/kaushalluffa">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
