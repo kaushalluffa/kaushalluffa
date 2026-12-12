@@ -1,6 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hey%20there!%20I'm%20Kaushal%20%F0%9F%91%8B&fontSize=36&fontColor=fff&animation=fadeIn&fontAlignY=35"/>
 
 <div align="center">
+  <a href="https://kaushalluffa.com/?utm_campaign=portfolio&utm_source=github" target="_blank">My Portfolio</a>
   <a href="https://linkedin.com/in/kaushalluffa">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
